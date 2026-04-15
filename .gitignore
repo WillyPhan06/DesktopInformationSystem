@@ -73,9 +73,11 @@ iisexpress/
 .env.local
 .env.*.local
 
-# Application settings (local overrides)
+# Application settings (contains sensitive connection strings)
+appsettings.json
 appsettings.Development.json
 appsettings.Production.json
+appsettings.*.json
 
 # Database files
 *.mdf
